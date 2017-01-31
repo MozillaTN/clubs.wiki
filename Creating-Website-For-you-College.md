@@ -52,3 +52,23 @@ Change the following based on your college club.
 3. In **url: https://mozillatn.github.io/clubs** you have to change the **clubs** to **your_college_repo** so it will be like **url: https://mozillatn.github.io/your_college_repo**
 
 Now save the file
+
+### Step 6: Push it to github
+After you save your file Please push is to github. As of now maintainer for every repo is limited.
+Now you will be in **/your_college_repo/docs** folder, for first time commit we have to add all files. So use following command.
+
+1. Add all the files in Repo
+> git add *
+
+When we type **``git add *``** it means we are telling git to add all the files in that repo.
+
+2. Commit The added files
+Next step is to commit with message what we have added or why we have added.
+> git commit -m "Your Message"
+
+When we type **``git commit -m "Your Message"``** it means we are telling the message why we added.
+
+3. Push it to github
+> git push origin master
+
+We are saying to push the codes to **master** branch. You will be asked for username and password of github please provide them to push
