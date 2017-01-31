@@ -29,3 +29,26 @@ College website maintainer/ designer plays very important role and will be the f
 >  The Hash you got has to be appended after this **https://www.gravatar.com/avatar/** so it will become https://www.gravatar.com/avatar/41c39033134359ca0171676f23f5171d298
 
 > Then you can have the size of image in pixel by adding ?s=256 , 256 means 256px , we can have upto 2048.
+
+
+### Step 4: Clone the Repo
+This is some what is small hack, but it is easier to do.
+
+1. Clone our Theme repo using 
+> **git clone https://github.com/MozillaTN/clubs.git**
+
+2. Clone your College repo folder, now I am showing demo of SRMKzilla
+> **git clone https://github.com/MozillaTN/SRMKzilla.git**
+
+3. Then inside your college Repo folder you will see README.md file. Now create a folder named **docs**.
+4. After creating the **docs** folder, you copy all the contents of from **clubs/docs** and copy in **your_college_repo/docs**
+
+### Step 5: Changing Values for your club
+Now inside **your_college_repo/docs** you will see a file named **_config.yml**. We will be changing few things in this file.
+Change the following based on your college club.
+
+1. Change the title so it will be reflected in website **title**: MozillaTN Club Name
+2. Change the **description**
+3. In **url: https://mozillatn.github.io/clubs** you have to change the **clubs** to **your_college_repo** so it will be like **url: https://mozillatn.github.io/your_college_repo**
+
+Now save the file
